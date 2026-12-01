@@ -23,16 +23,6 @@
       "pub": "2027-04-30"
     },
     {
-      "journal": "CG&A",
-      "title": "Special Issue on Next-Generation XR Displays",
-      "ddl": "2026-12-02",
-      "url": "https://www.computer.org/digital-library/magazines/cg/cfp-next-generation-xr-displays",
-      "relevant": false,
-      "source": "manual",
-      "note": "디스플레이 인지 실시간 렌더링, foveated 렌더링, XR 압축·스트리밍",
-      "pub": "2027-05"
-    },
-    {
       "journal": "Graphical Models",
       "title": "Special Section on Computer Graphics, Artificial Intelligence and Data Processing (ICCAID 2026)",
       "ddl": "2026-12-09",
@@ -150,5 +140,5 @@
       "note": "3D 재구성, 뉴럴 렌더링, NVS, implicit 표현"
     }
   ],
-  "manual_checked": "2026-11-16"
+  "manual_checked": "2026-12-01"
 }
